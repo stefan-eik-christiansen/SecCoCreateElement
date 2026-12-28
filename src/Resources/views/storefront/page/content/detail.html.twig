@@ -1,0 +1,9 @@
+{% sw_extends '@Storefront/storefront/page/content/detail.html.twig' %}
+
+{% block page_content_section %}
+    {% if section.type == 'sec-minimal-markup' %}
+        {% sw_include '@SecCoCreateElement/storefront/section/cms-section-sec-minimal-markup.html.twig' %}
+    {% else %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

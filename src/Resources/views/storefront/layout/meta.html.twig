@@ -1,0 +1,10 @@
+{% sw_extends '@Storefront/storefront/layout/meta.html.twig' %}
+
+{% block layout_head_stylesheet %}
+    {{ parent() }}
+
+    {% set secCmsPage = page.landingPage.cmsPage ?? page.cmsPage ?? null %}
+    {% for css in sec_co_create_styles(secCmsPage) %}
+        <style>{{ css|raw }}</style>
+    {% endfor %}
+{% endblock %}

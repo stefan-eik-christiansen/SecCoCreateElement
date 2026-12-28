@@ -1,0 +1,43 @@
+.sw-cms-stage-section-selection:has(> .sec-cms-section-choice) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    height: auto;
+    min-height: 200px;
+    padding: 16px;
+    text-align: center;
+}
+
+.sec-cms-section-choice {
+    cursor: pointer;
+}
+
+.sec-cms-section-choice__container {
+    margin-inline: auto;
+    max-width: 72%;
+}
+
+.sec-cms-html-twig-preview {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 96px;
+    padding: 12px;
+}
+
+.sec-cms-html-twig-preview blockquote {
+    margin: 0;
+}
+
+.sec-cms-html-twig-preview h1 {
+    font-size: 13px;
+    line-height: 1.35;
+    margin: 0 0 6px;
+}
+
+.sec-cms-html-twig-preview p {
+    font-size: 11px;
+    line-height: 1.35;
+    margin: 0;
+}
+

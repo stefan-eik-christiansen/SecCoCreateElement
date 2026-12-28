@@ -1,0 +1,16 @@
+{% block sw_cms_stage_section_selection__fullwidth %}
+    {% parent %}
+    <div
+        class="sec-cms-section-choice"
+        role="button"
+        tabindex="0"
+        @click="selectSection('sec-minimal-markup')"
+        @keydown.enter.prevent="selectSection('sec-minimal-markup')"
+        @keydown.space.prevent="selectSection('sec-minimal-markup')"
+    >
+        <div class="sw-cms-stage-section-selection__default-preview" aria-hidden="true">
+            <div class="sw-cms-stage-section-selection__default-preview-inner sec-cms-section-choice__container"></div>
+        </div>
+        {{ $tc('sec-co-create-element.section') }}
+    </div>
+{% endblock %}

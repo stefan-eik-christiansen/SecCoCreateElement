@@ -1,0 +1,15 @@
+<div>
+    <sw-text-editor
+        :label="$tc('sw-cms.elements.text.config.label.content')"
+        :value="element.config.content.value"
+        enable-transparent-background
+        @update:value="updateConfig('content', $event)"
+    />
+
+    <sw-code-editor
+        :label="$tc('sec-co-create-element.styles')"
+        :value="element.config.styles.value"
+        mode="text"
+        @update:value="updateConfig('styles', $event)"
+    />
+</div>

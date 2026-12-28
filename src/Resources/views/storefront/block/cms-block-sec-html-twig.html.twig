@@ -1,0 +1,10 @@
+{% block block_sec_html_twig %}
+    {% set element = block.slots.getSlot('content') %}
+    {% if element %}
+        {% if element.type == 'sec-html-twig' %}
+            {% sw_include '@SecCoCreateElement/storefront/element/cms-element-sec-html-twig.html.twig' with {element: element} %}
+        {% else %}
+            {% sw_include '@Storefront/storefront/element/cms-element-' ~ element.type ~ '.html.twig' ignore missing %}
+        {% endif %}
+    {% endif %}
+{% endblock %}

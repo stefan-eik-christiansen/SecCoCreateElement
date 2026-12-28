@@ -1,0 +1,14 @@
+<div class="container{% if section.cssClass %} {{ section.cssClass }}{% endif %}{% if not visibility.mobile %} hidden-mobile{% endif %}{% if not visibility.tablet %} hidden-tablet{% endif %}{% if not visibility.desktop %} hidden-desktop{% endif %}">
+    {% for block in section.blocks %}
+        {% set element = block.slots.getSlot('content') %}
+        {% if block.type in ['text', 'sec-html-twig'] and element and element.type in ['text', 'sec-html-twig'] %}
+            {% if element.type == 'sec-html-twig' %}
+                {% sw_include '@SecCoCreateElement/storefront/element/cms-element-sec-html-twig.html.twig' with {element: element} %}
+            {% else %}
+                {{ element.data.content|raw }}
+            {% endif %}
+        {% else %}
+            {% sw_include '@Storefront/storefront/section/cms-section-block-container.html.twig' %}
+        {% endif %}
+    {% endfor %}
+</div>
